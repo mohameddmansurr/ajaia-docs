@@ -1,0 +1,2 @@
+# The local embedded database. The Vercel CLI does not read .gitignore.
+.data
