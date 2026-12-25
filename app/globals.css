@@ -164,7 +164,7 @@ dialog h2 { font-size: 1.2rem; }
 
 @media (max-width: 640px) {
   .topbar { flex-wrap: wrap; padding: 8px 12px; }
-  .title-slot { order: 1; flex-basis: 100%; }
+  .topbar .title-slot { order: 1; flex-basis: 100%; }
   .save-status { margin-left: auto; }
   .page-head h1 { flex-basis: 100%; }
   .toolbar { position: static; justify-content: flex-start; }
