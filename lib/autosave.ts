@@ -35,6 +35,7 @@ export class Autosaver<T> {
 
   private failure: { message: string; conflict: boolean } | null = null;
   private retries = 0;
+  private closed = false;
 
   private state: SaveState = { status: "saved", message: "" };
   private listeners = new Set<() => void>();
@@ -74,6 +75,20 @@ export class Autosaver<T> {
     return !this.hasUnsavedEdits;
   }
 
+  /** The editor is on screen. */
+  open() {
+    this.closed = false;
+  }
+
+  /**
+   * The editor is going away: save what is left, once. Without this limit, a retry could succeed
+   * much later and make a newly opened editor for the same document look out of date.
+   */
+  close() {
+    this.closed = true;
+    void this.flush();
+  }
+
   private schedule(delay: number) {
     clearTimeout(this.timer);
     this.timer = setTimeout(() => {
@@ -105,7 +120,7 @@ export class Autosaver<T> {
       this.failure = { message, conflict: status === 409 };
       if (status === 0 || status >= 500) {
         this.retries++;
-        this.schedule(Math.min(MAX_BACKOFF_MS, 1_000 * 2 ** this.retries));
+        if (!this.closed) this.schedule(Math.min(MAX_BACKOFF_MS, 1_000 * 2 ** this.retries));
       } else {
         this.retries = 0; // asking again will not help; the next edit tries once more
       }

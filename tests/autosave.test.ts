@@ -118,6 +118,18 @@ describe("Autosaver", () => {
     expect(status()).toBe("error");
   });
 
+  it("after closing, tries once more and then stays quiet", async () => {
+    const { saver, requests, type } = setup();
+    type("text");
+    await wait(1000);
+    await requests[0].fail(0);
+    saver.close();
+    expect(requests).toHaveLength(2);
+    await requests[1].fail(0);
+    await wait(120_000);
+    expect(requests).toHaveLength(2);
+  });
+
   it("flush sends pending edits at once and waits for the one in flight", async () => {
     const { saver, requests, type } = setup();
     type("first");

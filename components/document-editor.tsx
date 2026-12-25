@@ -45,6 +45,7 @@ export function DocumentEditor({ doc, onReload }: Props) {
   });
 
   useEffect(() => {
+    saver.open();
     const onHide = () => {
       if (document.visibilityState === "hidden") void saver.flush();
     };
@@ -56,7 +57,7 @@ export function DocumentEditor({ doc, onReload }: Props) {
     return () => {
       document.removeEventListener("visibilitychange", onHide);
       window.removeEventListener("beforeunload", onLeave);
-      void saver.flush(); // leaving through the app, for example with the Back button
+      saver.close(); // leaving through the app, for example with the Back button
     };
   }, [saver]);
 

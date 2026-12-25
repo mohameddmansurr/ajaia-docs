@@ -113,11 +113,11 @@ input[type="email"], input[type="text"] {
 .empty { padding: 22px 18px; border: 1px dashed #b4c0c5; border-radius: 12px; color: var(--muted); }
 
 /* Editor */
-.title-input {
+.topbar .title-input {
   width: 100%; min-width: 0; font-size: 1.05rem; font-weight: 600;
-  border-color: transparent !important; background: transparent !important; text-overflow: ellipsis;
+  border-color: transparent; background: transparent; text-overflow: ellipsis;
 }
-.title-input:hover, .title-input:focus { border-color: var(--line) !important; }
+.topbar .title-input:is(:hover, :focus) { border-color: var(--line); }
 .save-status { font-size: 0.875rem; color: var(--muted); white-space: nowrap; min-width: 5.5em; text-align: right; }
 .save-status[data-status="unsaved"] { color: var(--warn); }
 .save-status[data-status="error"], .save-status[data-status="conflict"] { color: var(--danger); font-weight: 600; }
