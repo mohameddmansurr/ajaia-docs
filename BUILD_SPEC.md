@@ -86,39 +86,39 @@ Set `shouldRerenderOnTransaction: false` and `immediatelyRender: false` in `useE
 
 ## 6. Acceptance criteria
 ### Documents and editing
-- [ ] AC-1 A signed-in user creates a document and lands in its editor.
-- [ ] AC-2 Renaming persists after refresh; an empty title is rejected or becomes "Untitled".
-- [ ] AC-3 Bold, italic, underline, H1, H2, bulleted and numbered lists work from the toolbar, which shows the active state.
-- [ ] AC-4 After refresh and after reopening from the list, text and formatting are unchanged.
-- [ ] AC-5 The status shows Unsaved, Saving, Saved or Error, and never Saved while edits are unconfirmed.
-- [ ] AC-6 A stale save from a second tab gets 409 and does not overwrite newer content.
+- [x] AC-1 A signed-in user creates a document and lands in its editor.
+- [x] AC-2 Renaming persists after refresh; an empty title is rejected or becomes "Untitled".
+- [x] AC-3 Bold, italic, underline, H1, H2, bulleted and numbered lists work from the toolbar, which shows the active state.
+- [x] AC-4 After refresh and after reopening from the list, text and formatting are unchanged.
+- [x] AC-5 The status shows Unsaved, Saving, Saved or Error, and never Saved while edits are unconfirmed.
+- [x] AC-6 A stale save from a second tab gets 409 and does not overwrite newer content.
 
 ### File import
-- [ ] AC-7 `.txt`, `.md` and `.docx` each create a new editable document titled from the file name.
-- [ ] AC-8 Headings, lists, bold, italic and underline from a `.docx` survive import.
-- [ ] AC-9 Unsupported, oversized or corrupt files show a clear message and create nothing.
-- [ ] AC-10 The UI and README state the supported types and size limit.
-- [ ] AC-11 Scripts and `javascript:` links in an imported file never execute.
+- [x] AC-7 `.txt`, `.md` and `.docx` each create a new editable document titled from the file name.
+- [x] AC-8 Headings, lists, bold, italic and underline from a `.docx` survive import.
+- [x] AC-9 Unsupported, oversized or corrupt files show a clear message and create nothing.
+- [x] AC-10 The UI and README state the supported types and size limit.
+- [x] AC-11 Scripts and `javascript:` links in an imported file never execute.
 
 ### Sharing and access
-- [ ] AC-12 The owner shares by email; unknown email, self-share and duplicates are handled clearly.
-- [ ] AC-13 "Owned by me" and "Shared with me" are visibly separate, and shared items show the owner.
-- [ ] AC-14 A shared user can open and edit, but cannot share.
-- [ ] AC-15 A user without access gets 403 from every document route, including direct URL and API calls.
+- [x] AC-12 The owner shares by email; unknown email, self-share and duplicates are handled clearly.
+- [x] AC-13 "Owned by me" and "Shared with me" are visibly separate, and shared items show the owner.
+- [x] AC-14 A shared user can open and edit, but cannot share.
+- [x] AC-15 A user without access gets 403 from every document route, including direct URL and API calls.
 
 ### Quality and delivery
-- [ ] AC-16 Automated tests cover: no access gets 403, access works after sharing, non-owner cannot share, stale version gets 409.
-- [ ] AC-17 Loading, empty and error states exist for the list and editor.
-- [ ] AC-18 A fresh clone runs by following the README only.
+- [x] AC-16 Automated tests cover: no access gets 403, access works after sharing, non-owner cannot share, stale version gets 409.
+- [x] AC-17 Loading, empty and error states exist for the list and editor.
+- [x] AC-18 A fresh clone runs by following the README only.
 - [ ] AC-19 The live URL passes AC-1, AC-4, AC-7, AC-13 and AC-15.
-- [ ] AC-20 Typing does not re-render the whole editor shell (checked in React Profiler).
+- [x] AC-20 Typing does not re-render the whole editor shell (checked in React Profiler).
 
 ## 7. Deliverables
-- [ ] Source code
-- [ ] README.md: setup, run, test, seeded accounts, supported file types
-- [ ] ARCHITECTURE.md: priorities and tradeoffs
+- [x] Source code
+- [x] README.md: setup, run, test, seeded accounts, supported file types
+- [x] ARCHITECTURE.md: priorities and tradeoffs
 - [ ] AI_WORKFLOW.md: tools used, where they sped up work, output changed or rejected, how it was verified
-- [ ] SUBMISSION.md: what is included, working, incomplete, and next 2-4 hours
+- [x] SUBMISSION.md: what is included, working, incomplete, and next 2-4 hours
 - [ ] Live URL, walkthrough video (3-5 min) URL in a text file, screenshots if setup needs extra steps
 - [ ] One Google Drive folder with everything, link checked for reviewer access
 

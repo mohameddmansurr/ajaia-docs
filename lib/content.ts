@@ -16,6 +16,8 @@ export const cleanTitle = (title: string) => storable(title).trim().slice(0, MAX
 
 /** Checks that `value` is a document our editor can open and returns it as JSON text for the database. */
 export function serializeContent(value: unknown): string {
+  // Refuse huge input before the much slower validation below.
+  if ((JSON.stringify(value)?.length ?? 0) > MAX_CONTENT_BYTES) throw new HttpError(413, CONTENT_TOO_LARGE);
   let doc: Node;
   try {
     doc = Node.fromJSON(schema, value as JSONContent);
