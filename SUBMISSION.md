@@ -7,7 +7,7 @@
 | Source code | This repository |
 | Setup, run, test, demo users, file types | [README.md](README.md) |
 | Priorities and tradeoffs | [ARCHITECTURE.md](ARCHITECTURE.md) |
-| How AI was used | AI_WORKFLOW.md (**to be added**) |
+| How AI was used | [AI_WORKFLOW.md](AI_WORKFLOW.md) |
 | Live URL | https://ajaia-docs-one-kappa.vercel.app |
 | Walkthrough video link | **to be added** |
 
@@ -29,7 +29,7 @@
 
 ## Incomplete
 
-- AI_WORKFLOW.md and the walkthrough video, marked above.
+- The walkthrough video, marked above.
 
 ## Next 2-4 hours
 

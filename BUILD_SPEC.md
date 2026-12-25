@@ -117,7 +117,7 @@ Set `shouldRerenderOnTransaction: false` and `immediatelyRender: false` in `useE
 - [x] Source code
 - [x] README.md: setup, run, test, seeded accounts, supported file types
 - [x] ARCHITECTURE.md: priorities and tradeoffs
-- [ ] AI_WORKFLOW.md: tools used, where they sped up work, output changed or rejected, how it was verified
+- [x] AI_WORKFLOW.md: tools used, where they sped up work, output changed or rejected, how it was verified
 - [x] SUBMISSION.md: what is included, working, incomplete, and next 2-4 hours
 - [ ] Live URL, walkthrough video (3-5 min) URL in a text file, screenshots if setup needs extra steps
 - [ ] One Google Drive folder with everything, link checked for reviewer access
