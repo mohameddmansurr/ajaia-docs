@@ -1,5 +1,7 @@
 # Ajaia Docs
 
+**Live demo:** https://ajaia-docs-one-kappa.vercel.app
+
 A small document editor. Create or import a document, format it, share it by email, and it saves as you type.
 
 Built with Next.js, TypeScript, Tiptap and Postgres (Supabase when deployed).
@@ -59,7 +61,7 @@ The tests call the real API routes against a real in-memory Postgres, so they ne
 1. Create a Supabase project. Under **Connect**, copy the **Transaction pooler** connection string (port 6543) and put your database password in it. URL-encode any special characters in the password.
 2. Copy `.env.example` to `.env.local`, set `DATABASE_URL`, and run `npm run db:setup`. This creates the tables and demo users, and is safe to run again.
 3. Import the repository in Vercel, or run `npx vercel`. Set two environment variables: `DATABASE_URL` and `SESSION_SECRET` (at least 32 characters).
-4. Deploy.
+4. Deploy. `vercel.json` runs the app in Dublin. Change `regions` if your database is somewhere else.
 
 Both variables are for the server only. Never give them a `NEXT_PUBLIC_` prefix.
 

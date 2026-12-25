@@ -110,7 +110,7 @@ Set `shouldRerenderOnTransaction: false` and `immediatelyRender: false` in `useE
 - [x] AC-16 Automated tests cover: no access gets 403, access works after sharing, non-owner cannot share, stale version gets 409.
 - [x] AC-17 Loading, empty and error states exist for the list and editor.
 - [x] AC-18 A fresh clone runs by following the README only.
-- [ ] AC-19 The live URL passes AC-1, AC-4, AC-7, AC-13 and AC-15.
+- [x] AC-19 The live URL passes AC-1, AC-4, AC-7, AC-13 and AC-15.
 - [x] AC-20 Typing does not re-render the whole editor shell (checked in React Profiler).
 
 ## 7. Deliverables

@@ -8,7 +8,7 @@
 | Setup, run, test, demo users, file types | [README.md](README.md) |
 | Priorities and tradeoffs | [ARCHITECTURE.md](ARCHITECTURE.md) |
 | How AI was used | AI_WORKFLOW.md (**to be added**) |
-| Live URL | **to be added** |
+| Live URL | https://ajaia-docs-one-kappa.vercel.app |
 | Walkthrough video link | **to be added** |
 
 ## Working
@@ -23,12 +23,13 @@
 
 - 49 automated tests run the API routes against a real in-memory Postgres, plus the autosave timing rules.
 - A scripted Microsoft Edge session went through every item above on a production build, using the deployed app's database driver against PostgreSQL 19 on the same machine.
+- The live site (Vercel and Supabase) passed the browser checks for creating, editing, reopening, importing, sharing and refusing access.
 - A fresh clone was installed, tested and run by following the README only.
 - Typing 51 characters re-rendered the save status only, not the editor shell, title or toolbar. This was counted with React's DevTools hook, the same source the Profiler uses.
 
 ## Incomplete
 
-- **Deployment (AC-19).** The app has not been deployed. Nothing has been checked on a live URL or against Supabase itself, including its connection pooler and encrypted connection. The steps are in the README.
+- AI_WORKFLOW.md and the walkthrough video, marked above.
 
 ## Next 2-4 hours
 
