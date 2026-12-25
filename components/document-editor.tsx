@@ -83,7 +83,7 @@ export function DocumentEditor({ doc, onReload }: Props) {
     <>
       <header className="topbar">
         <Link href="/documents" className="button" onClick={leave}>Documents</Link>
-        <div className="grow">
+        <div className="grow title-slot">
           <TitleInput initial={doc.title} onChange={(value) => ((title.current = value), saver.edit())} />
         </div>
         <SaveStatusText saver={saver} />
