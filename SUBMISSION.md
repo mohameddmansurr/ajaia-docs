@@ -9,7 +9,7 @@
 | Priorities and tradeoffs | [ARCHITECTURE.md](ARCHITECTURE.md) |
 | How AI was used | [AI_WORKFLOW.md](AI_WORKFLOW.md) |
 | Live URL | https://ajaia-docs-one-kappa.vercel.app |
-| Walkthrough video link | **to be added** |
+| Walkthrough video | In the [Google Drive folder](https://drive.google.com/drive/folders/1Gy97j2gxtVSNzw_ppXpJgbCmuSRMK2LA?usp=sharing) |
 
 ## Working
 
@@ -29,7 +29,7 @@
 
 ## Incomplete
 
-- The walkthrough video, marked above.
+- None of the acceptance criteria in [BUILD_SPEC.md](BUILD_SPEC.md) are open. Known limits are listed in [ARCHITECTURE.md](ARCHITECTURE.md).
 
 ## Next 2-4 hours
 

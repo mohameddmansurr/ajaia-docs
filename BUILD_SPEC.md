@@ -119,8 +119,8 @@ Set `shouldRerenderOnTransaction: false` and `immediatelyRender: false` in `useE
 - [x] ARCHITECTURE.md: priorities and tradeoffs
 - [x] AI_WORKFLOW.md: tools used, where they sped up work, output changed or rejected, how it was verified
 - [x] SUBMISSION.md: what is included, working, incomplete, and next 2-4 hours
-- [ ] Live URL, walkthrough video (3-5 min) URL in a text file, screenshots if setup needs extra steps
-- [ ] One Google Drive folder with everything, link checked for reviewer access
+- [x] Live URL, walkthrough video (3-5 min) URL in a text file, screenshots if setup needs extra steps
+- [x] One Google Drive folder with everything, link checked for reviewer access
 
 The candidate writes AI_WORKFLOW.md from what actually happened and records the video.
 
