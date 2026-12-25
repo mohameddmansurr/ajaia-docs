@@ -29,3 +29,17 @@ export async function api<T>(url: string, init: RequestInit & { json?: unknown }
 
 export const messageOf = (error: unknown) =>
   error instanceof ApiError ? error.message : "Something went wrong. Please try again.";
+
+// Browsers refuse a keepalive request with a body over 64 KiB.
+const KEEPALIVE_LIMIT = 60 * 1024;
+
+/** Saves a document. `keepalive` lets a small save finish even if the tab is closed meanwhile. */
+export function saveDocument(id: string, changes: { title: string; content: unknown; version: number }) {
+  const body = JSON.stringify(changes);
+  return api<{ version: number }>(`/api/documents/${id}`, {
+    method: "PATCH",
+    headers: { "Content-Type": "application/json" },
+    body,
+    keepalive: new TextEncoder().encode(body).length < KEEPALIVE_LIMIT,
+  });
+}
